@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Shatter — a neon top-down space-rock shooter with a central gravity well that runs entirely in the browser.",
+  "scripts": { "build": "node build.mjs", "dev": "node --input-type=module -e \"import('http').then(({createServer})=>createServer((q,r)=>import('fs').then(fs=>fs.createReadStream(q.url==='/'?'dist/index.html':'dist'+q.url).pipe(r))).listen(4173))\"" },
   "devDependencies": {
     "playwright": "1.61.0"
   }
